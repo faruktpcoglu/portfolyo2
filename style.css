@@ -1,0 +1,161 @@
+/* Temel renkler ve sayfa ayarları */
+:root {
+  font-family: Arial, sans-serif;
+  color: #243047;
+  background: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+  border-bottom: 1px solid #e5e9f0;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+a {
+  color: #3157c8;
+  text-decoration: none;
+}
+
+button {
+  padding: 10px 14px;
+  border: 1px solid #d5dbea;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+main {
+  display: grid;
+  max-width: 1000px;
+  gap: 24px;
+  margin: 80px auto;
+  padding: 0 24px;
+}
+
+section {
+  padding: 56px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 35px #24304712;
+}
+
+h1 {
+  max-width: 700px;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.1;
+}
+
+section p {
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+ul {
+  line-height: 1.9;
+}
+
+/* Koyu mod */
+body.karanlik-mod {
+  color: #eef2ff;
+  background: #111827;
+}
+
+body.karanlik-mod header,
+body.karanlik-mod section,
+body.karanlik-mod article,
+body.karanlik-mod button {
+  color: #eef2ff;
+  background: #1f2937;
+  border-color: #374151;
+}
+
+body.karanlik-mod a {
+  color: #93c5fd;
+}
+
+/* Koyu modda sayfanın en altındaki beyaz alanı önler */
+html:has(body.karanlik-mod),
+html:has(body.karanlik-mod) body,
+html:has(body.karanlik-mod) main {
+  background: #111827 !important;
+}
+
+/* İletişim formu */
+form {
+  max-width: 600px;
+  margin-top: 24px;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid #d5dbea;
+  border-radius: 8px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+form button {
+  margin-top: 8px;
+}
+
+body.karanlik-mod input,
+body.karanlik-mod textarea {
+  color: #eef2ff;
+  background: #111827;
+  border-color: #4b5563;
+}
+
+/* Proje ve sertifika listesi */
+article {
+  display: inline-block;
+  width: calc(50% - 14px);
+  margin: 6px;
+  padding: 16px;
+  vertical-align: top;
+  border: 1px solid #e5e9f0;
+  border-radius: 12px;
+}
+
+article h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+body.karanlik-mod article {
+  border-color: #374151;
+}
+
+@media (max-width: 650px) {
+  article {
+    width: 100%;
+    margin: 6px 0;
+  }
+}
